@@ -79,7 +79,7 @@ Configuración de **NGINX** en **Ubuntu Server** (`192.168.56.101`) para servir 
 
 1. **Asegurar el enlace simbólico en `sites-enabled` y recargar NGINX:**
 
-   ```bash
+```bash
    sudo ln -sf /etc/nginx/sites-available/default /etc/nginx/sites-enabled/default
    sudo nginx -t && sudo systemctl reload nginx
 ```
