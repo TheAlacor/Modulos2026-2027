@@ -37,6 +37,7 @@ server {
         proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
     }
 }
+```
 
 ## Parte 2: Configuración de NGINX en el Puerto 8080 (Ubuntu Server)
 
@@ -81,6 +82,7 @@ Configuración de **NGINX** en **Ubuntu Server** (`192.168.56.101`) para servir 
    ```bash
    sudo ln -sf /etc/nginx/sites-available/default /etc/nginx/sites-enabled/default
    sudo nginx -t && sudo systemctl reload nginx
+```
 
 ### Capturas
 
