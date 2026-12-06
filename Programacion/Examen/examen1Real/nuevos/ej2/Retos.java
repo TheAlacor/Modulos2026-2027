@@ -20,4 +20,6 @@ public class Retos {
         }
         return total;
     }
+
+    public static void main(String[] )
 }

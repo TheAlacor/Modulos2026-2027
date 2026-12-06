@@ -19,8 +19,6 @@ public class EsPicoDeTres {
     }
 
     public static void main(String[] args){
-        System.out.println("9190" + esPicoDeTres(9190));
-        System.out.println("232" + esPicoDeTres(232));
-        System.out.println("7878" + esPicoDeTres(7879));
+        
     }
 }

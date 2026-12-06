@@ -12,3 +12,6 @@
 * **Conectividad y cortafuegos:** El puerto **443/tcp** debe estar accesible desde el equipo cliente (sin bloqueo por `ufw` u otro cortafuegos).
 
 ![Captura de pantalla mostrando https://192.168.56.101 en el navegador](capturas/captura.png)
+
+Enlace github:
+https://github.com/TheAlacor/Modulos2026-2027/tree/main/despliegueAW/Actividades/Practical%20Assignment%202.5
